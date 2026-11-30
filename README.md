@@ -1,7 +1,11 @@
-- 👋 Hi, I’m @bjmikia
-- 👀 I’m interested in computer science, cybersecurity and other things like baking and photography
-- 🌱 I am learning cybersecurity and management at Efrei Paris 
-- 💞️ I’m looking to collaborate on all the projects that could help me progress and reach my goal of working in cybersecurity
+### 👋 Hi, I'm @bjmikia
+
+- 🎓 Recently graduated from Efrei Paris (MSc Cybersecurity & Management)
+- 🔐 GRC background (2 years of work-study in IT Risk & Cyber), with hands-on technical skills: BTL1, eJPT, CTFs (404CTF, FCSC)
+- 🎯 Aiming for a SOC Analyst role, with a strong interest in digital forensics (DFIR)
+- 🛠️ Currently building labs, pentest reports and SOC/network exercises, all documented in my repos (EN/FR)
+- 🧶 Outside of cyber, I crochet handmade bags and accessories
+- 💞 Open to collaborating on any project that helps me grow in cybersecurity
 
 
 <!---
